@@ -1,0 +1,20 @@
+body{
+    background-image: url(cake2.jpg);
+    background-repeat: no-repeat;
+    background-size: 1950px 1000px;
+    background-color: gold;
+}
+h1{
+    color: aliceblue;
+}
+label{
+    color: aliceblue;
+}
+form{
+    
+    width:250px ;
+    margin-left: 20px;
+    margin-top: 20px;
+    padding-left: 10px;
+
+}

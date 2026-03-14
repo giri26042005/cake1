@@ -1,0 +1,29 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+background-image: url(cakewala1.avif);
+background-repeat: no-repeat;
+background-size: 1950px 1000px;
+}
+#text1{
+    color: white;
+    font-size: 70px;
+    margin-top: 20px;
+    margin-right: 68px;
+    }
+#text2{
+    color: rgb(165, 248, 0);
+    font-size: 35px;
+    margin-top: 1px;
+    margin-right: 68px;
+}
+button{
+    height: 20px;
+    width: 60px;
+    margin-top: 2px;
+}
+button:hover{
+    background-color: black;
+}
